@@ -1,0 +1,519 @@
+{
+  "date": "2026-12-08",
+  "made_up": "Every project, number and headline in this file is made up. None of it is revenue.",
+  "headline": "The Pivot Before Last pivots to The Pivot Before Last AI",
+  "title": "The Pivot Before Last becomes The Pivot Before Last AI",
+  "index": {
+    "value": 13372.36,
+    "change_pct": -2.3
+  },
+  "top": [
+    {
+      "rank": 1,
+      "prev_rank": 1,
+      "id": "linkpage",
+      "name": "Yet Another Link Page",
+      "mmr": 4798485,
+      "change_pct": 0,
+      "verified": "vibes",
+      "card": {
+        "s": 3520497069,
+        "d": 3,
+        "c": "wall"
+      }
+    },
+    {
+      "rank": 2,
+      "prev_rank": 2,
+      "id": "screenshot-maker",
+      "name": "Revenue Screenshot Maker",
+      "mmr": 3129099,
+      "change_pct": -10.3,
+      "verified": "a spreadsheet",
+      "card": {
+        "s": 3243308033,
+        "d": 3,
+        "c": "crayon"
+      }
+    },
+    {
+      "rank": 3,
+      "prev_rank": 3,
+      "id": "uptime-monitor",
+      "name": "Uptime Monitor Monitor",
+      "mmr": 1639132,
+      "change_pct": 2,
+      "verified": "me",
+      "card": {
+        "s": 2454969819,
+        "d": 3,
+        "c": "hockey"
+      }
+    },
+    {
+      "rank": 4,
+      "prev_rank": 4,
+      "id": "timer-timer",
+      "name": "Timer for Timers AI",
+      "mmr": 1238785,
+      "change_pct": 12.9,
+      "verified": "vibes",
+      "card": {
+        "s": 1940790783,
+        "d": 3,
+        "c": "hockey"
+      }
+    },
+    {
+      "rank": 5,
+      "prev_rank": 5,
+      "id": "crm-for-one",
+      "name": "CRM for One AI",
+      "mmr": 588021,
+      "change_pct": -3.4,
+      "verified": "the founder",
+      "card": {
+        "s": 1943893554,
+        "d": 3,
+        "c": "crayon"
+      }
+    },
+    {
+      "rank": 6,
+      "prev_rank": 6,
+      "id": "ai-wrapper",
+      "name": "AI Wrapper #8",
+      "mmr": 505850,
+      "change_pct": 6.2,
+      "verified": "my alt",
+      "card": {
+        "s": 2842748750,
+        "d": 3,
+        "c": "whale"
+      }
+    },
+    {
+      "rank": 7,
+      "prev_rank": 7,
+      "id": "dashboards",
+      "name": "Dashboard of Dashboards",
+      "mmr": 435939,
+      "change_pct": 6.7,
+      "verified": "my mom",
+      "card": {
+        "s": 2882320718,
+        "d": 3,
+        "c": "wall"
+      }
+    },
+    {
+      "rank": 8,
+      "prev_rank": 9,
+      "id": "deck-gen",
+      "name": "Deck Generator Generator",
+      "mmr": 245210,
+      "change_pct": 4.2,
+      "verified": "me",
+      "card": {
+        "s": 2321991843,
+        "d": 3,
+        "c": "whale"
+      }
+    },
+    {
+      "rank": 9,
+      "prev_rank": 8,
+      "id": "boilerplate",
+      "name": "Boilerplate Boilerplate",
+      "mmr": 229715,
+      "change_pct": -35.5,
+      "verified": "the founder",
+      "card": {
+        "s": 965284670,
+        "d": 3,
+        "c": "whale"
+      }
+    },
+    {
+      "rank": 10,
+      "prev_rank": 10,
+      "id": "name-picker",
+      "name": "Startup Name Picker AI",
+      "mmr": 185402,
+      "change_pct": -1.9,
+      "verified": "my alt",
+      "card": {
+        "s": 2776610067,
+        "d": 3,
+        "c": "whale"
+      }
+    },
+    {
+      "rank": 11,
+      "prev_rank": 12,
+      "id": "domain-2am",
+      "name": "Domain I Bought at 2am",
+      "mmr": 95944,
+      "change_pct": -0.1,
+      "verified": "a screenshot",
+      "card": {
+        "s": 931572442,
+        "d": 2,
+        "c": "hockey"
+      }
+    },
+    {
+      "rank": 12,
+      "prev_rank": 11,
+      "id": "agent-agents",
+      "name": "Agent That Agents AI",
+      "mmr": 88889,
+      "change_pct": -36.5,
+      "verified": "trust me",
+      "card": {
+        "s": 198786433,
+        "d": 2,
+        "c": "whale"
+      }
+    },
+    {
+      "rank": 13,
+      "prev_rank": 13,
+      "id": "seo-robot",
+      "name": "SEO Blog Robot AI",
+      "mmr": 49123,
+      "change_pct": 8.7,
+      "verified": "nobody",
+      "card": {
+        "s": 713783522,
+        "d": 2,
+        "c": "hockey"
+      }
+    },
+    {
+      "rank": 14,
+      "prev_rank": 15,
+      "id": "dark-mode",
+      "name": "Dark Mode as a Service",
+      "mmr": 32931,
+      "change_pct": 15.2,
+      "verified": "the founder",
+      "card": {
+        "s": 3204538080,
+        "d": 2,
+        "c": "hockey"
+      }
+    },
+    {
+      "rank": 15,
+      "prev_rank": 14,
+      "id": "landing-deluxe",
+      "name": "Landing Page Deluxe AI",
+      "mmr": 31838,
+      "change_pct": 0.5,
+      "verified": "trust me",
+      "card": {
+        "s": 1797564003,
+        "d": 2,
+        "c": "wall"
+      }
+    },
+    {
+      "rank": 16,
+      "prev_rank": 17,
+      "id": "weekend-hack",
+      "name": "Weekend Hack, Day 400",
+      "mmr": 20084,
+      "change_pct": 9.2,
+      "verified": "my mom",
+      "card": {
+        "s": 1949100804,
+        "d": 2,
+        "c": "hockey"
+      }
+    },
+    {
+      "rank": 17,
+      "prev_rank": 16,
+      "id": "blue-calendar",
+      "name": "Calendar but Blue",
+      "mmr": 16746,
+      "change_pct": -24.2,
+      "verified": "my mom",
+      "card": {
+        "s": 1189342550,
+        "d": 2,
+        "c": "whale"
+      }
+    },
+    {
+      "rank": 18,
+      "prev_rank": 18,
+      "id": "newsletter",
+      "name": "Newsletter Newsletter AI",
+      "mmr": 15157,
+      "change_pct": -8.1,
+      "verified": "trust me",
+      "card": {
+        "s": 2800401865,
+        "d": 2,
+        "c": "wall"
+      }
+    },
+    {
+      "rank": 19,
+      "prev_rank": 19,
+      "id": "invoice-thing",
+      "name": "Invoice Thing v3 AI",
+      "mmr": 13203,
+      "change_pct": -2.1,
+      "verified": "my mom",
+      "card": {
+        "s": 3247265877,
+        "d": 2,
+        "c": "hockey"
+      }
+    },
+    {
+      "rank": 20,
+      "prev_rank": 20,
+      "id": "pivot-before-last",
+      "name": "The Pivot Before Last AI",
+      "mmr": 12804,
+      "change_pct": 30.7,
+      "verified": "a screenshot",
+      "card": {
+        "s": 3432716017,
+        "d": 2,
+        "c": "whale"
+      },
+      "pivoted_from": "The Pivot Before Last"
+    }
+  ],
+  "bench": [
+    {
+      "rank": 21,
+      "prev_rank": 23,
+      "id": "vibe-crm",
+      "name": "Vibe Coded CRM AI",
+      "mmr": 8908,
+      "change_pct": 18.1,
+      "verified": "vibes",
+      "card": {
+        "s": 1630569543,
+        "d": 1,
+        "c": "whale"
+      }
+    },
+    {
+      "rank": 22,
+      "prev_rank": 21,
+      "id": "moms-favorite",
+      "name": "Mom's Favorite SaaS AI",
+      "mmr": 8556,
+      "change_pct": -2.4,
+      "verified": "vibes",
+      "card": {
+        "s": 103627234,
+        "d": 1,
+        "c": "wall"
+      }
+    },
+    {
+      "rank": 23,
+      "prev_rank": 22,
+      "id": "wrapper-wrapper",
+      "name": "Wrapper Wrapper",
+      "mmr": 7916,
+      "change_pct": -9.7,
+      "verified": "trust me",
+      "card": {
+        "s": 2746854582,
+        "d": 1,
+        "c": "hockey"
+      }
+    },
+    {
+      "rank": 24,
+      "prev_rank": 25,
+      "id": "ramen",
+      "name": "Ramen Profitable Ramen",
+      "mmr": 6818,
+      "change_pct": 18.5,
+      "verified": "my mom",
+      "card": {
+        "s": 3066234840,
+        "d": 1,
+        "c": "hockey"
+      }
+    },
+    {
+      "rank": 25,
+      "prev_rank": 24,
+      "id": "habit-tracker",
+      "name": "Habit Tracker #42",
+      "mmr": 5517,
+      "change_pct": -4.4,
+      "verified": "the founder",
+      "card": {
+        "s": 4174419172,
+        "d": 1,
+        "c": "crayon"
+      }
+    },
+    {
+      "rank": 26,
+      "prev_rank": 26,
+      "id": "spreadsheet-ai",
+      "name": "Spreadsheet, But AI 2.0",
+      "mmr": 3966,
+      "change_pct": 23.6,
+      "verified": "the founder",
+      "card": {
+        "s": 2076040610,
+        "d": 1,
+        "c": "whale"
+      }
+    },
+    {
+      "rank": 27,
+      "prev_rank": 30,
+      "id": "directories",
+      "name": "Directory of Directories",
+      "mmr": 3074,
+      "change_pct": 25.6,
+      "verified": "my mom",
+      "card": {
+        "s": 1802978350,
+        "d": 1,
+        "c": "wall"
+      }
+    },
+    {
+      "rank": 28,
+      "prev_rank": 27,
+      "id": "waitlist",
+      "name": "Waitlist, No Product AI",
+      "mmr": 2804,
+      "change_pct": -7.3,
+      "verified": "my alt",
+      "card": {
+        "s": 3177056180,
+        "d": 1,
+        "c": "whale"
+      }
+    },
+    {
+      "rank": 29,
+      "prev_rank": 28,
+      "id": "todo-again",
+      "name": "Todo App (Again)",
+      "mmr": 2707,
+      "change_pct": 7,
+      "verified": "nobody",
+      "card": {
+        "s": 3556256003,
+        "d": 1,
+        "c": "wall"
+      }
+    },
+    {
+      "rank": 30,
+      "prev_rank": 29,
+      "id": "fake-door",
+      "name": "Fake Door Test",
+      "mmr": 2385,
+      "change_pct": -3.9,
+      "verified": "a spreadsheet",
+      "card": {
+        "s": 949301630,
+        "d": 1,
+        "c": "wall"
+      }
+    },
+    {
+      "rank": 31,
+      "prev_rank": 31,
+      "id": "courses",
+      "name": "Course About Courses",
+      "mmr": 1858,
+      "change_pct": 5.4,
+      "verified": "my alt",
+      "card": {
+        "s": 2678662307,
+        "d": 1,
+        "c": "wall"
+      }
+    },
+    {
+      "rank": 32,
+      "prev_rank": 32,
+      "id": "pomodoro",
+      "name": "Pomodoro but Angrier",
+      "mmr": 1456,
+      "change_pct": 9.2,
+      "verified": "vibes",
+      "card": {
+        "s": 1626266147,
+        "d": 1,
+        "c": "crayon"
+      }
+    },
+    {
+      "rank": 33,
+      "prev_rank": 33,
+      "id": "feedback-widget",
+      "name": "Unused Feedback Widget",
+      "mmr": 472,
+      "change_pct": 7.5,
+      "verified": "vibes",
+      "card": {
+        "s": 3336931995,
+        "d": 0,
+        "c": "crayon"
+      }
+    },
+    {
+      "rank": 34,
+      "prev_rank": 34,
+      "id": "email-reheater",
+      "name": "Cold Email Reheater",
+      "mmr": 427,
+      "change_pct": -0.5,
+      "verified": "trust me",
+      "card": {
+        "s": 3150560604,
+        "d": 0,
+        "c": "wall"
+      }
+    },
+    {
+      "rank": 35,
+      "prev_rank": 35,
+      "id": "side-project",
+      "name": "Side Project #15",
+      "mmr": 361,
+      "change_pct": 4,
+      "verified": "vibes",
+      "card": {
+        "s": 2299650582,
+        "d": 0,
+        "c": "whale"
+      }
+    },
+    {
+      "rank": 36,
+      "prev_rank": 36,
+      "id": "prompt-library",
+      "name": "Prompt Library #12",
+      "mmr": 158,
+      "change_pct": 24.4,
+      "verified": "the founder",
+      "card": {
+        "s": 577579240,
+        "d": 0,
+        "c": "crayon"
+      }
+    }
+  ]
+}
